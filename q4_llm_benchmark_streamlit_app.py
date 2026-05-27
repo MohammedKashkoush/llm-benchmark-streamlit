@@ -313,7 +313,7 @@ tab1, tab2, tab3, tab4, tab5 = st.tabs([
     "2. Visualizations",
     "3. Model Comparison",
     "4. Bootstrap CI",
-    "5. Copyable Report"
+    "5. Report"
 ])
 
 
@@ -702,7 +702,7 @@ with tab4:
 # ============================================================
 
 with tab5:
-    st.header("5. Copyable Report Text")
+    st.header("5. Report")
 
     st.markdown("""
     This text updates according to the current selected subset.
@@ -764,7 +764,7 @@ This confidence interval describes the uncertainty around the estimated median M
         report_text = "Report text cannot be generated because the required columns are missing."
 
     st.text_area(
-        "Copy this text into your notebook/report",
+        "Question 4 Report",
         report_text,
         height=500
     )
